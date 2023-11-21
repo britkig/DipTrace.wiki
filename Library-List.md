@@ -5,3 +5,5 @@
 **rpi-pico.lib**: Raspberry Pi Pico (W)
 
 **seeed.lib**: SEEED-brand modules
+
+**waveshare.lib**: Waveshare-brand modules
